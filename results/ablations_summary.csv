@@ -1,0 +1,11 @@
+ablation,code,collapsed,outcome
+Baseline (2-step),official,0/10,reference
+No exp map (ρ = A),official,5/10,half the runs collapse
+1-step training,official,0/10,works like 2-step
+3-step training,official,1/3,mostly works (1 of 3 collapsed)
+γ = 0 (no prediction),official,0/2,"no collapse, weak structure"
+γ = 40,official,0/3,works
+γ = 4000,official,3/3,always collapses
+δ = 0 (no sparsity),official,1/3,less reliable (1 of 3 collapsed)
+δ = 1,official,0/3,worse reconstruction
+No reconstruction,ours,5/5,trivial solution ρ ≈ 0
